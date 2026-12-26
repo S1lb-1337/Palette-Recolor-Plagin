@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=palette_recolor_studio
+X-Python-2-Compatible=false
+Name=Palette Recolo Plagin v1.4.1
+Comment=Extract palettes from the whole image and recolor layers
